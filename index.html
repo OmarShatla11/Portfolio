@@ -547,7 +547,7 @@
             <!-- Metrics Bar -->
             <div class="metrics-bar">
                 <div class="metric-item">
-                    <div class="metric-value">5+</div>
+                    <div class="metric-value">6+</div>
                     <div class="metric-label">BI Projects</div>
                 </div>
                 <div class="metric-item">
@@ -685,9 +685,28 @@
         </div>
         
         <div class="projects-grid">
-            
-            <!-- Project 1: HR Analytics & Employee Retention Dashboard -->
+
+            <!-- Project 1 (TOP): Enterprise Supply Chain & Logistics Analytics Hub -->
             <div class="project-card" data-aos="fade-up">
+                <div class="project-body">
+                    <h3 class="project-title">Enterprise Supply Chain & Logistics Analytics Hub</h3>
+                    <p class="project-desc">End-to-End Business Intelligence & Data Engineering solution analyzing $74K+ inventory assets and $207K+ freight expenses. Built with SQL Server (Views/T-SQL) and Power BI to solve data duplication and model stockout risks.</p>
+                    <div class="project-tags">
+                        <span class="chip">SQL Server</span>
+                        <span class="chip">Power BI</span>
+                        <span class="chip">Advanced DAX</span>
+                        <span class="chip">Supply Chain</span>
+                        <span class="chip">T-SQL Views</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://omarshatla11.github.io/Supply_Chain/" target="_blank" class="btn btn-primary" style="flex: 1; justify-content: center;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                        <a href="https://github.com/OmarShatla11/Supply_Chain" target="_blank" class="btn btn-outline" style="flex: 1; justify-content: center;"><i class="fa-brands fa-github"></i> Repo</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Project 2: HR Analytics & Employee Retention Dashboard -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="100">
                 <div class="project-body">
                     <h3 class="project-title">HR Analytics & Employee Retention Dashboard</h3>
                     <p class="project-desc">Interactive 2-page Power BI dashboard evaluating employee attrition drivers, job satisfaction levels, and overtime impacts across departments to empower HR decision-making.</p>
@@ -704,8 +723,8 @@
                 </div>
             </div>
 
-            <!-- Project 2: Sales & Profitability -->
-            <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+            <!-- Project 3: Sales & Profitability -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="200">
                 <div class="project-body">
                     <h3 class="project-title">Sales & Profitability Analysis</h3>
                     <p class="project-desc">Analyzed sales performance, revenue metrics, and profit margins across regions and categories. Modeled relational data in Power Query and created DAX measures for dynamic KPI tracking.</p>
@@ -722,8 +741,8 @@
                 </div>
             </div>
 
-            <!-- Project 3: Graduation Project MORA ERP -->
-            <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+            <!-- Project 4: Graduation Project MORA ERP -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="300">
                 <div class="project-body">
                     <h3 class="project-title">MORA Intelligent ERP System Integrated with AI</h3>
                     <p class="project-desc">Developed an AI-powered ERP system featuring sales forecasting and anomaly detection features. Led the Data module including relational database design, SQL queries, and business reporting. (Graduation Project - Grade: Excellent)</p>
@@ -737,8 +756,8 @@
                 </div>
             </div>
 
-            <!-- Project 4: Airline Performance -->
-            <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+            <!-- Project 5: Airline Performance -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="400">
                 <div class="project-body">
                     <h3 class="project-title">Airline Performance Analysis</h3>
                     <p class="project-desc">Transformed flight operational data to analyze delay trends, flight volumes, and carrier efficiency using relational data models and dynamic KPIs.</p>
@@ -754,8 +773,8 @@
                 </div>
             </div>
 
-            <!-- Project 5: Call Center Performance -->
-            <div class="project-card" data-aos="fade-up" data-aos-delay="400">
+            <!-- Project 6: Call Center Performance -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="500">
                 <div class="project-body">
                     <h3 class="project-title">Call Center Performance Dashboard</h3>
                     <p class="project-desc">Business intelligence dashboard evaluating call center KPIs, agent efficiency, call volumes, response times, and customer satisfaction metrics.</p>
@@ -811,8 +830,8 @@
             once: true
         });
 
-        var themeToggleBtn = document.getElementById('themeToggle');
-        var htmlElement = document.documentElement;
+        const themeToggleBtn = document.getElementById('themeToggle');
+        const htmlElement = document.documentElement;
 
         if (themeToggleBtn) {
             themeToggleBtn.addEventListener('click', function() {
